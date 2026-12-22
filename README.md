@@ -33,7 +33,7 @@ People type the same number in many ways: `0803...`, `803...`, `234803...`, `+23
 ## Install
 
 ```sh
-npm install github:Ibeneme/naija-phone
+npm install naija-phone
 ```
 
 No dependencies. TypeScript types are included. Needs Node.js 20 or newer.
